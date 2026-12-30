@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><title>Student performance prediction</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font-family:Verdana,sans-serif;background:#eef3f1;color:#17302b;max-width:36rem;margin:2rem auto;padding:0 1rem;line-height:1.6}h1{line-height:1.2}label{display:block;margin-top:1rem}input{width:100%;box-sizing:border-box;padding:.6rem;font:inherit}button{margin-top:1.5rem;padding:.7rem 1.4rem;background:#1f6f5c;color:#fff;border:0;font:inherit;cursor:pointer}img{max-width:100%}</style></head><body>
+<h1>Student performance prediction</h1>
+<form action="/predict" method="post">
+<label>Hours studied<input type="number" name="hours" min="0" step="any" required></label>
+<label>Attendance (%)<input type="number" name="attendance" min="0" max="100" step="any" required></label>
+<label>Previous score<input type="number" name="previous" min="0" max="100" step="any" required></label>
+<button>Predict result</button>
+</form></body></html>
